@@ -70,13 +70,13 @@ var GLOSARIO = {
     var g = GLOSARIO[a.getAttribute('data-glosa')];
     if (!g) return;
     a.href = '#';
-    a.setAttribute('title', '¿Qué es ' + g.titulo.toLowerCase() + '?');
+    a.setAttribute('title', LM.lang === 'en' ? 'What is ' + LM.t(g.titulo).toLowerCase() + '?' : '¿Qué es ' + g.titulo.toLowerCase() + '?');
     a.addEventListener('click', function (e) {
       e.preventDefault();
-      document.getElementById('glosario-titulo').textContent = g.titulo;
-      document.getElementById('glosario-texto').textContent = g.texto;
+      document.getElementById('glosario-titulo').textContent = LM.t(g.titulo);
+      document.getElementById('glosario-texto').textContent = LM.t(g.texto);
       var im = document.getElementById('glosario-img');
-      if (g.foto) { im.src = g.foto; im.alt = g.fotoAlt || ''; im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
+      if (g.foto) { im.src = g.foto; im.alt = LM.t(g.fotoAlt || ''); im.hidden = false; } else { im.hidden = true; im.removeAttribute('src'); }
       d.showModal();
     });
   });
