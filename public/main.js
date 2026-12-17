@@ -98,3 +98,11 @@ var GLOSARIO = {
     fotos[i].classList.add('activa');
   }, calma ? 9000 : 6000);
 })();
+
+// Galería completa de la casa: se abre en una ventana aparte
+(function () {
+  var d = document.getElementById('galeria-casa'), b = document.getElementById('abrir-galeria-casa');
+  if (!d || !b || typeof d.showModal !== 'function') return;
+  b.addEventListener('click', function () { d.showModal(); d.scrollTop = 0; });
+  d.querySelector('.galeria-completa-cerrar').addEventListener('click', function () { d.close(); });
+})();

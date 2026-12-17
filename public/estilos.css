@@ -427,3 +427,11 @@ summary{font-family:var(--serif);font-weight:500;font-size:22px}
 .hito-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px;max-width:620px}
 .hito-fotos img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--radio,10px)}
 @media (max-width:600px){.hito-fotos{gap:6px}}
+
+/* Galería completa de la casa (ventana aparte) */
+.galeria-boton-fila{margin-top:28px;text-align:center}
+.galeria-completa{border:0;padding:56px 0 40px;width:100%;max-width:100%;height:100%;max-height:100%;background:#FBF8F1;color:#1E3328}
+.galeria-completa::backdrop{background:rgba(17,30,25,.7)}
+.galeria-completa-cerrar{position:fixed;top:12px;right:16px;z-index:2;width:44px;height:44px;border:0;border-radius:50%;background:#1E3328;color:#fff;font-size:28px;line-height:1;cursor:pointer}
+.galeria-boton-fila .btn-borde{background:transparent;color:#1E3328;border:1.5px solid #1E3328;border-radius:999px;padding:15px 28px;font:600 14px/1.2 inherit;font-family:inherit;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.galeria-boton-fila .btn-borde:hover{background:#1E3328;color:#fff}
