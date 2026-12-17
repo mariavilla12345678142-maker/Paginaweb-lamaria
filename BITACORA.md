@@ -45,7 +45,7 @@ Armada el 26 de octubre de 2026. Reúne los documentos de novedades del proyecto
 ### 13 de octubre · Bold reemplaza a Wompi
 - **Bold aprobado.** Wompi queda descartado.
 - El motor de pagos se reescribió para Bold: firma de integridad, botón de pago, aviso automático (webhook) y consulta del estado del pago. 40 pruebas automáticas pasaron.
-- Textos de la página: "Pago seguro con Bold: tarjetas, PSE, Nequi y Botón Bancolombia."
+- Textos de la página: "Pago seguro con Bold: tarjetas, PSE y Nequi."
 - El paquete siguió saliendo con los pagos apagados, para encenderlos aparte cuando todo estuviera listo.
 
 ### 15–17 de octubre · Tripadvisor y Google
