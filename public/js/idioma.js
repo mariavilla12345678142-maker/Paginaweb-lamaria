@@ -96,8 +96,9 @@
   }
 
   function recorrer(el) {
-    if (el.nodeType !== 1 || SALTAR[el.tagName.toUpperCase()]) return;
+    if (el.nodeType !== 1) return;
     atributos(el);
+    if (SALTAR[el.tagName.toUpperCase()]) return;
     var d = dic();
     if (esUnidad(el)) {
       var sz = serializar(el);

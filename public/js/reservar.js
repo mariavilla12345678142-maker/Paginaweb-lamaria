@@ -6,7 +6,7 @@
   // Se enciende solo cuando las llaves de Bold están puestas en Cloudflare (ver js/bold.js).
   var PAGOS_EN_LINEA = false;
   var MESES = ['Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio', 'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'];
-  var DIAS = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+  var DIAS = window.LM && LM.lang === 'en' ? ['M', 'T', 'W', 'T', 'F', 'S', 'S'] : ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
   var MES_CORTO = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 
   var $ = function (id) { return document.getElementById(id); };

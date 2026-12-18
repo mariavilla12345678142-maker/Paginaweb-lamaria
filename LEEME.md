@@ -8,6 +8,11 @@ Dirección: **https://reservanaturallamaria.com**
 - Los pagos en línea se encienden solos cuando las dos llaves de Bold están puestas en Cloudflare. Sin ellas, las reservas se envían por WhatsApp. Las cabalgatas siempre van por WhatsApp con Jhon.
 - `public/admin.html` → panel privado para ver las reservas (pide la clave `CLAVE_ADMIN`).
 
+## Versión en inglés (botón ES/EN)
+- El texto de las páginas sigue en español. El botón ES/EN cambia los textos usando `public/js/idioma.js` y las traducciones de `public/js/idioma-en.js` (para corregir una, se edita solo el texto en inglés).
+- Si agregas o cambias un texto en español, agrégalo también en `idioma-en.js`; si no, esa frase se queda en español cuando alguien ve la página en inglés.
+- Cada página nueva debe cargar `js/idioma-en.js` y `js/idioma.js` antes de sus otros scripts.
+
 ## Configuración en Cloudflare (Workers y Pages → proyecto de la página)
 - Compilación: sin comando de compilación · carpeta de salida `public`.
 - Enlace KV con el nombre **RESERVAS**.
